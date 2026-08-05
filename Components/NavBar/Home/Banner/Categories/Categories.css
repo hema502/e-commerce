@@ -1,0 +1,42 @@
+.categories {
+    text-align: center;
+}
+
+
+.categories h2 {
+    color:#ff4f9a;
+}
+
+
+.category-container {
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+
+.category-card {
+
+    width:200px;
+    padding:20px;
+    border-radius:20px;
+    background:white;
+    box-shadow:0 5px 15px #ddd;
+
+}
+
+
+.category-card img {
+
+    width:150px;
+    height:150px;
+    border-radius:50%;
+}
+
+
+.category-card:hover {
+
+    transform:translateY(-10px);
+    transition:0.3s;
+
+}
